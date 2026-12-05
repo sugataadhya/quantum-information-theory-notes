@@ -6,8 +6,7 @@ A collection of notes on quantum information theory, quantum communication, quan
 
 ## Contents
 
-### Note 1
-#### Introduction to Quantum Computing
+### Note 1: Introduction to Quantum Computing
 
 - Qubits and superposition
 - Quantum gates
@@ -21,8 +20,7 @@ A collection of notes on quantum information theory, quantum communication, quan
 
 ---
 
-### Note 2
-#### Quantum Teleportation: Complete Mathematical Derivation and Quantum Circuit
+### Note 2: Quantum Teleportation: Complete Mathematical Derivation and Quantum Circuit
 
 - Bell-state entanglement
 - Teleportation protocol
@@ -35,8 +33,7 @@ A collection of notes on quantum information theory, quantum communication, quan
 
 ---
 
-### Note 3 
-### Quantum Noise – Amplitude Damping
+### Note 3: Quantum Noise – Amplitude Damping
 
 - Physical Interpretation of Amplitude Damping
 - Kraus Operator Formalism and Density Matrix Representation
