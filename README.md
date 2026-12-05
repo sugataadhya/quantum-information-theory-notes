@@ -35,6 +35,13 @@ A collection of notes on quantum information theory, quantum communication, quan
 
 ---
 
+### Note 3 
+### Quantum Noise – Amplitude Damping
+
+- Physical Interpretation of Amplitude Damping
+- Kraus Operator Formalism and Density Matrix Representation
+- Single-Qubit and Multi-Qubit Amplitude Damping
+
 ## Repository Structure
 
 ```text
